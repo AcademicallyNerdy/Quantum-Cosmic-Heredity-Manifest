@@ -14,3 +14,7 @@ High-redshift observations from the James Webb Space Telescope (JWST) revealing 
 
 ## Citation & License
 This work is released as open-access under the MIT License for source assets. Preprints and DOI metadata are archived via Zenodo.
+
+## License
+- **Paper, Figures & LaTeX Manifest:** Licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Code & Software Utilities:** Licensed under the [MIT License](LICENSE).
