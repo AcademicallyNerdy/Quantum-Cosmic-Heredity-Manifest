@@ -1,7 +1,5 @@
 # Quantum Cosmic Heredity (QCH) — Version 2.0 Manifest [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22134335.svg)](https://doi.org/10.5281/zenodo.22134335)
 
-# Quantum Cosmic Heredity (QCH) — Version 2.0 Manifest
-
 This repository contains the complete LaTeX source, TikZ vector assets, and compiled production PDF for **Quantum Cosmic Heredity (QCH) Version 2.0: A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity**.
 
 ## Abstract
