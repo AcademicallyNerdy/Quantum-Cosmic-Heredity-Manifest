@@ -3,7 +3,7 @@
 This repository contains the complete LaTeX source, TikZ vector assets, and compiled production PDF for **Quantum Cosmic Heredity (QCH) Version 2.0: A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity**.
 
 ## Abstract
-High-redshift observations from the James Webb Space Telescope (JWST) revealing mature galaxies at $z > 10$ ($t \lesssim 300\text{--}400\text{ Myr}$) introduce significant structural tension with standard $\Lambda$CDM hierarchical accretion. The QCH framework replaces the classical initial singularity with a non-singular Planck-density bounce governed by a ghost-free Hassan-Rosen bimetric action, demonstrating that child manifolds inherit a pre-baked topological entanglement matrix $\mathcal{E}(\mathbf{k})$ across the Kerr Singularity Canal.
+High-redshift observations from the James Webb Space Telescope (JWST) revealing mature galaxies at $z > 10$ ($t \lesssim 300\text{--}400\text{ Myr}$) introduce significant structural tension with standard $\Lambda\text{CDM}$ hierarchical accretion. The QCH framework replaces the classical initial singularity with a non-singular Planck-density bounce governed by a ghost-free Hassan-Rosen bimetric action, demonstrating that child manifolds inherit a pre-baked topological entanglement matrix $\mathcal{E}(\mathbf{k})$ across the Kerr Singularity Canal.
 
 ## Repository Structure
 - `main.tex`: Master LaTeX document setup and preamble.
