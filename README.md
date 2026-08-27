@@ -1,0 +1,1 @@
+# Quantum-Cosmic-Heredity-Manifest
