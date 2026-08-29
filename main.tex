@@ -2,15 +2,34 @@
 
 % --- Essential Packages ---
 \usepackage[utf8]{inputenc}
-\usepackage{amsmath,amssymb,amsfonts,cite,graphicx}
+
+% --- Font Setup (Added Here) ---
+\usepackage[T1]{fontenc}      % Ensures clean text rendering and scaling
+\usepackage{helvet}          % Loads Helvetica sans-serif font
+\newcommand{\calibrifont}{\fontfamily{phv}\selectfont}
+
+\usepackage{amsmath,amssymb,amsfonts,graphicx} % Removed 'cite' to prevent biblatex conflict
 \usepackage{geometry}
 \geometry{margin=1in}
+
+% --- Hyperlinks (Always keep hyperref last) ---
 \usepackage{hyperref}
 \hypersetup{colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue}
 
-% --- TikZ Graphics Setup ---
+
+
+% --- TikZ Graphics Setup & Color Definitions ---
 \usepackage{tikz}
+\usepackage{xcolor}
 \usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, patterns}
+
+\definecolor{mothergreen}{RGB}{46, 204, 113}
+\definecolor{childmagenta}{RGB}{232, 67, 147}
+\definecolor{coredark}{RGB}{30, 39, 46}
+
+% --- Cite and References Setup ---
+\usepackage[backend=biber,style=numeric,sorting=nyt]{biblatex}
+\addbibresource{references.bib}
 
 % --- Custom Notation Shortcuts ---
 \newcommand{\Maccum}{\mathcal{M}_{\text{accum}}}
@@ -19,20 +38,36 @@
 \newcommand{\Nsuper}{N_{\text{super}}}
 \newcommand{\Ematrix}{\mathcal{E}(\mathbf{k})}
 
+% --- VERSION CONTROL ---
+\newcommand{\pubversion}{v2.0.3}                        % Edit this when you update
+\newcommand{\pubstatus}{Pre-print}                      % e.g., Pre-print, Camera-Ready
+
+% --- FONTS AND DATES ---
+\newcommand{\pubdate}{\today}
+
 \title{\textbf{Quantum Cosmic Heredity (QCH):\\ A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity}}
-\author{\textbf{Christi Rosen}
+\author{\textbf{By Christi Rosen}
 \\ \small Independent Research Group 
 \\ \small \texttt{Academically.Nerdy@gmail.com} 
 \\ \small ORCID: \href{https://orcid.org/0009-0002-2171-462X}{0009-0002-2171-462X}}
-\date{\today}
+\date{}
 
 \begin{document}
 
 \maketitle
 
+\begin{center}
+\calibrifont
+This paper is currently in its \pubversion{} stage, updated on \pubdate.
+\end{center}
+
+\vspace*{0.1in}
+
 \begin{abstract}
 High-redshift deep-field observations from the James Webb Space Telescope (JWST) revealing mature, chemically enriched galaxies at $z > 10$ ($t \lesssim 300\text{--}400\text{ Myr}$) introduce significant structural tension with standard $\Lambda$CDM hierarchical accretion timescales. We present the Quantum Cosmic Heredity (QCH) framework, a cosmological model that replaces the classical singularity with a non-singular Planck-density bounce governed by a ghost-free Hassan-Rosen bimetric action, offering a continuous cosmological loop that naturally resolves high-redshift structure anomalies.
 \end{abstract}
+
+\vspace*{0.5in}
 
 \hrule % Visual section boundary marker
 
@@ -45,6 +80,11 @@ High-redshift deep-field observations from the James Webb Space Telescope (JWST)
 \input{sections/02_bimetric_geometry}
 \input{sections/03_four_stage_cycle}
 \input{sections/04_observational_jwst}
-\input{sections/05_conclusion}
+\input{sections/05_child_black_holes}
+\input{sections/06_dark_matter_seeding}
+\input{sections/07_conclusion}
+
+\newpage
+\printbibliography[heading=bibintoc, title={References}]
 
 \end{document}

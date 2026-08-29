@@ -1,0 +1,45 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.5, >=Stealth]
+
+    % Grid background (subtle)
+
+    % --- Top Title ---
+    \node[font=\large\bfseries, color=green!80!black] at (1.09, 6.16) {Accumulation Metric ($\Maccum$)};
+    \draw[line width=1.5pt, green!80!black, fill=black!5] (-0.5,-0.5) circle (3.0cm);
+    \node[align=center, font=\small\bfseries, color=green!70!black] at (0.2,-4.26) {
+        Gravitational Containment Bubble ($\Omega_{\text{mother}}$)\\
+        $\rho \to \rhocrit$
+    };
+    \draw[line width=2pt, yellow!90!black] (2.5, -0.59) -- (2.5, 3.5)
+        node[font=\small\bfseries, color=yellow!80!black, align=left, above right, very near end] {Tangent Interface};
+    \node[align=center, font=\small\bfseries, color=magenta!90!black] at (0.53, 4.39) {
+        Child Gravitational Containment Bubble ($\Omega_{\text{child}}$)\\
+        $\rho \to \rhocrit$
+    };
+    \draw[->, line width=1.5pt, magenta!80!black] (0.01, 3.21) -- (-1.37, 3.21)
+        node[left, font=\large\bfseries] {$\Delta P_{\text{tidal}}$};
+    \fill[red!85!black] (2.53, -0.57) -- (2.53, -0.05) -- (2.76, -0.3) -- cycle;
+    \node[font=\small\bfseries, color=red!85!black] at (3.05, -1.76) {Ingress};
+    \draw[dotted, line width=1.5pt, red!85!black] (2.61, -0.48) -- (2.6, -1.57);
+    \filldraw[line width=1.2pt, magenta!90!black, fill=magenta!40]
+        (2.48, 0.09) % Bottom pinch at interface
+        -- (2.48, 2.09) % Rise along vertical interface
+        .. controls (2.51, 3.53) and (0.11, 4.16) .. (0.03, 3.44) % Top bulge over Mother Core
+        .. controls (-0.03, 1.96) and (0.72, 2.76) .. (1.88,1.38) % Inner boundary resting on Mother Core
+        -- (2.23,0.84) % Close at ingress neck
+        -- cycle;
+    \filldraw[line width=1.2pt, orange!90!black, fill=orange!80!black] 
+        (2.77, -0.65) rectangle (5.47, 0.06);
+    \node[font=\footnotesize\bfseries, color=black] at (4.12, -0.32) {Singularity Canal};
+    \node[font=\small\bfseries, color=black, align=center] at (5.04, -1.05) {(Kerr Throat Boundary)};
+    \node[above, font=\small\bfseries, color=blue!80!black] (node1) at (4.5, 0.78) {Mass Flux ($\mathbf{J}_{\text{energy}}$)};
+    \draw[->, line width=1.5pt, blue!80!black] (5.06,0.82) -- (2.73, 0.82) -- (2.51, -0.28);
+
+\end{tikzpicture}
+
+\vspace{10.5em} % Adds vertical space
+
+\caption{Geometric schematic of the child Gravitational Containment Bubble ($\Omega_{\text{child}}$) siphoning into the Mother Core ($\Omega_{\text{mother}}$) along the vertical Tangent Interface. Mass flux ($\mathbf{J}_{\text{energy}}$) enters via the Singularity Canal across the Kerr throat boundary into the ingress zone under tidal pressure strain ($\Delta P_{\text{tidal}}$).}
+\label{fig:child_gcb_siphon}
+\end{figure}
