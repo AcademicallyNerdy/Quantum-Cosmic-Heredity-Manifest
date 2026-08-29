@@ -15,7 +15,7 @@ High-redshift observations from the James Webb Space Telescope (JWST) revealing 
 ## License & Intellectual Property
 
 - **Manuscript, Figures, Vectors & Theoretical Framework:**  
-  Copyright © 2026. Distributed under the [Creative Commons Attribution 4.0 International License (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share, copy, and adapt this material in any medium or format, provided appropriate academic credit is given, a link to the license is provided, and any changes are clearly indicated.
+  Copyright © 2026. Distributed under the [Creative Commons Attribution 4.0 International License (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share, copy, and adapt this material in any medium or format, provided appropriate academic credit is given, a link to the license is provided, and any changes are clearly indicated. (LICENSE-CC)
 
 - **Source Code, LaTeX Scripts & Computation Utilities:**  
   Licensed under the open-source [MIT License](LICENSE). 
@@ -27,7 +27,7 @@ High-redshift observations from the James Webb Space Telescope (JWST) revealing 
 If you use, reference, or build upon the *Quantum Cosmic Heredity (QCH)* framework or its associated assets in academic literature, software, or media, please cite this work using the following metadata:
 
 **Preferred APA Citation:**
-> ROSEN, C. (2026). *Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity* (Version 2.0.3) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.22134334
+> Rosen, C. (2026). *Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity* (Version 2.0.3) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.22134334
 
 **BibTeX Entry:**
 ```bibtex
