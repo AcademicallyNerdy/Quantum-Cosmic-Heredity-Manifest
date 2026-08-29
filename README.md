@@ -1,6 +1,6 @@
 # Quantum Cosmic Heredity (QCH) — Version 2.0 Manifest [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22134335.svg)](https://doi.org/10.5281/zenodo.22134335)
 
-This repository contains the complete LaTeX source, TikZ vector assets, and compiled production PDF for **Quantum Cosmic Heredity (QCH) Version 2.0: A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity**.
+This repository contains the complete LaTeX source, TikZ vector assets, and compiled production PDF for **Quantum Cosmic Heredity (QCH) : A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity**.
 
 ## Abstract
 High-redshift observations from the James Webb Space Telescope (JWST) revealing mature galaxies at $z > 10$ ($t \lesssim 300\text{--}400\text{ Myr}$) introduce significant structural tension with standard $\Lambda\text{CDM}$ hierarchical accretion. The QCH framework replaces the classical initial singularity with a non-singular Planck-density bounce governed by a ghost-free Hassan-Rosen bimetric action, demonstrating that child manifolds inherit a pre-baked topological entanglement matrix $\mathcal{E}(\mathbf{k})$ across the Kerr Singularity Canal.
