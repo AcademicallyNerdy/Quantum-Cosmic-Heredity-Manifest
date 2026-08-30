@@ -32,7 +32,7 @@ If you use, reference, or build upon the *Quantum Cosmic Heredity (QCH)* framewo
 **BibTeX Entry:**
 ```bibtex
 @article{QCH_Version2_2026,
-  author       = {[ROSEN], [CHRISTI]},
+  author       = {[Rosen], [Christi]},
   title        = {{Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity}},
   month        = aug,
   year         = 2026,
