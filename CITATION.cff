@@ -1,6 +1,5 @@
 cff-version: 1.2.0
 title: "Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity"
-version: "2.0.3"
 date-released: "2026-08-29"
 authors:
   - family-names: "Rosen"
@@ -19,5 +18,17 @@ keywords:
   - quantum-cosmology
   - quantum-entanglement
   - theoretical-astrophysics
+  - "Astronomy"
+  - "Astrophysics"
+  - "Bimetric gravity"
+  - "Black holes"
+  - "Bounce cosmology"
+  - "Cosmology"
+  - "Dark matter"
+  - "JWST"
+  - "Loop quantum cosmology"
+  - "Quantum cosmology"
+  - "Quantum entanglement"
+  - "Theoretical astrophysics"
 doi: "10.5281/zenodo.22134334"
 repository-code: "https://github.com/AcademicallyNerdy/Quantum-Cosmic-Heredity-Manifest"
