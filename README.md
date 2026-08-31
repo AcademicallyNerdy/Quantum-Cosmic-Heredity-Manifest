@@ -31,17 +31,16 @@ High-redshift observations from the James Webb Space Telescope (JWST) revealing 
 If you use, reference, or build upon the *Quantum Cosmic Heredity (QCH)* framework or its associated assets in academic literature, software, or media, please cite this work using the following metadata:
 
 **Preferred APA Citation:**
-> Rosen, C. (2026). *Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity* (Version 2.0.3) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.22134334
+> Rosen, C. (2026). *Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity* (Vol: 2026) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.22134334
 
 **BibTeX Entry:**
 ```bibtex
-@article{QCH_Version2_2026,
+@article{CROSEN_QCH_2026,
   author       = {[Rosen], [Christi]},
   title        = {{Quantum Cosmic Heredity (QCH): A Non-Singular Bimetric Bounce Framework for Early Galaxy Formation and Cosmological Continuity}},
-  month        = aug,
   year         = 2026,
+  volume       = 2026,
   publisher    = {Zenodo},
-  version      = {v2.0.3},
   doi          = {10.5281/zenodo.22134334},
   url          = {[https://doi.org/10.5281/zenodo.22134334](https://doi.org/10.5281/zenodo.22134334)}
 }
